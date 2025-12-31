@@ -13,5 +13,4 @@ int left_pos = map(analogRead(A5), 0, 1023, 0, 90);
 int right_pos = map(analogRead(A5), 0, 1023, 90, 0);
 left_claw.write(left_pos);
 right_claw.write(right_pos);
-delay(20);
 }
